@@ -12,7 +12,7 @@
     {
       "name": "appstrate",
       "description": "Your Appstrate organization's skills, synced every session. Installs on a fresh machine; run `appstrate login` once (the plugin's setup skill says how)",
-      "homepage": "https://github.com/appstrate/appstrate/tree/main/apps/cli#appstrate-code-sync",
+      "homepage": "https://docs.appstrate.com/using-appstrate/claude-code-plugin",
       "category": "productivity",
       "keywords": [
         "appstrate",
