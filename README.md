@@ -16,7 +16,6 @@ The plugin holds no files of its own. Its marketplace entry runs `appstrate code
 
 ### Requirements
 
-- Claude Code **2.1.229** or later (command-sourced plugins).
 - The `appstrate` CLI, signed in with an organization pinned (`appstrate login` pins it when there is only one). Without the CLI on your `PATH`, the plugin runs it through `npx -y appstrate@latest`, which needs Node.js.
 
   ```sh
